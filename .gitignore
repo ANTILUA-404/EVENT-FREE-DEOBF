@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.tmp
+bot_tmp/
+.cache/
+.local/
+.lphxcache/
+.luau_history
+configs.json
+servers.json
+whitelist.json

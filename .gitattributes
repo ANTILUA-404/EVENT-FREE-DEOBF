@@ -1,0 +1,17 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.luau text eol=lf
+*.lua text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.jar binary
+*.so binary
+*.jsa binary
+lute binary
+lune binary
+luajit binary
+luajit-legacy binary
+lua5.4 binary
+luac5.4 binary
